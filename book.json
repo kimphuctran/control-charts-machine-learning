@@ -1,0 +1,27 @@
+{
+  "slug": "control-charts-machine-learning",
+  "title": "Control Charts and Machine Learning for Anomaly Detection in Manufacturing",
+  "subtitle": "",
+  "name": "Control Charts and Machine Learning for Anomaly Detection in Manufacturing",
+  "year": 2022,
+  "isbn": "978-3-030-83818-8",
+  "ebook": "978-3-030-83819-5",
+  "doi": "10.1007/978-3-030-83819-5",
+  "publisher": "Springer",
+  "series": "Springer Series in Reliability Engineering",
+  "status": "Published",
+  "due": "",
+  "kind": "Edited book",
+  "people": [
+    "Kim Phuc Tran"
+  ],
+  "role": "Editor",
+  "url": "https://link.springer.com/book/10.1007/978-3-030-83819-5",
+  "question": "Which chart detects a small change sooner?",
+  "topic": "Statistical process control",
+  "description": "A production measurement shifts upwards. Follow a one-sided Shewhart chart and a cumulative sum chart on paired synthetic streams. Each trial stops at 2,000 observations at the latest.",
+  "study": "Use the zero-shift reference. Compare the in-control means with their Monte Carlo standard errors before interpreting a change in detection delay.",
+  "lab_id": "11",
+  "repository": "https://github.com/kimphuctran/control-charts-machine-learning",
+  "lab_url": "https://kimphuctran.github.io/control-charts-machine-learning/"
+}
