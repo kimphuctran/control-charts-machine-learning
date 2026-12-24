@@ -1,5 +1,7 @@
 # Control Charts and Machine Learning for Anomaly Detection in Manufacturing
 
+**English** · [Français](README.fr.md) · [Nederlands](README.nl.md) · [Tiếng Việt](README.vi.md)
+
 Editor · Kim Phuc Tran  
 Springer · 2022 · Springer Series in Reliability Engineering
 
